@@ -2,7 +2,7 @@
 
 <h1 align="center">VETOR</h1>
 
-<p align="center">**Previsões com data, escritas antes do fato.**<br>**Cada registro traz as variáveis e a condição de resolução.**</p>
+<p align="center"><strong>Previsões com data, escritas antes do fato.</strong><br><strong>Cada registro traz as variáveis e a condição de resolução.</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 

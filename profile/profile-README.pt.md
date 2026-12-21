@@ -17,3 +17,7 @@ O VETOR é uma ferramenta de pesquisa. Previsão não é recomendação financei
 ## Use agora
 
 Leia as previsões datadas em https://vetor.camillodantas.com.br . Cada registro declara as variáveis e a condição que resolve a previsão. O VETOR é só pesquisa. Nada é vendido aqui.
+
+---
+
+Criado por [Camillo Dantas](https://github.com/camillodantas), especialista em SEO para IA e CEO da Success Makers. [camillodantas.com](https://camillodantas.com)

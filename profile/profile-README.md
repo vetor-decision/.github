@@ -17,3 +17,7 @@ VETOR is a research tool. A prediction is not financial advice. No outcome is gu
 ## Use it now
 
 Read the dated predictions at https://vetor.camillodantas.com.br . Each entry states its variables and the condition that resolves it. VETOR is research only. Nothing is sold here.
+
+---
+
+Created by [Camillo Dantas](https://github.com/camillodantas), SEO for AI specialist and CEO of Success Makers. [camillodantas.com](https://camillodantas.com)

@@ -2,7 +2,7 @@
 
 <h1 align="center">VETOR</h1>
 
-<p align="center">**Dated predictions, written before the event.**<br>**Each entry states its variables and its resolution condition.**</p>
+<p align="center"><strong>Dated predictions, written before the event.</strong><br><strong>Each entry states its variables and its resolution condition.</strong></p>
 
 <p align="center"><strong>English</strong> · <a href="profile-README.pt.md">Português</a> · <a href="profile-README.es.md">Español</a></p>
 

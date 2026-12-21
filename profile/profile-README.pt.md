@@ -1,0 +1,19 @@
+<p align="center"><img src="assets/banner.svg" alt="VETOR" width="100%"></p>
+
+<h1 align="center">VETOR</h1>
+
+<p align="center">**Previsões com data, escritas antes do fato.**<br>**Cada registro traz as variáveis e a condição de resolução.**</p>
+
+<p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
+
+| Registro | Conteúdo |
+|---|---|
+| Previsão | Data, variáveis e condição de resolução |
+| Resolução | O que aconteceu, conferido contra o registro |
+| Erros | Variável que falhou fica no registro |
+
+O VETOR é uma ferramenta de pesquisa. Previsão não é recomendação financeira. Nenhum resultado é garantido.
+
+## Use agora
+
+Leia as previsões datadas em https://vetor.camillodantas.com.br . Cada registro declara as variáveis e a condição que resolve a previsão. O VETOR é só pesquisa. Nada é vendido aqui.
